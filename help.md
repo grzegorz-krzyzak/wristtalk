@@ -47,7 +47,7 @@ In the Connect IQ app on your phone: WristTalk → Settings.
 | **Reply** | *Voice and text* or *Text only*. |
 | **Reply volume** | Quiet, Medium or Loud. |
 | **Vibration** | *Off*, *Minimal* (reply and errors) or *Full*. |
-| **Close when idle** | After this time the app asks *Stay?*, then closes. |
+| **Close when idle** | 30 s, 1 min or 2 min. After this time the app asks *Exit?* with the watch's own ✓ / ✕: ✓ closes it at once, ✕ (or BACK) keeps it open; with no answer it closes after 10 s. |
 | **Watch face text** | The text of WristTalk on a watch face, up to 12 characters. Empty: the icon alone. See [Questions](#questions) when the face keeps the old text. |
 
 ## In Home Assistant

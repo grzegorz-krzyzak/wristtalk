@@ -20,7 +20,6 @@ permalink: /
 <img src="assets/screenshots/3-listening.png" width="220" alt="Listening to a new command">
 <img src="assets/screenshots/4-thinking.png" width="220" alt="The command sent, the assistant thinking">
 <img src="assets/screenshots/5-replying.png" width="220" alt="The reply, shown and spoken">
-<img src="assets/screenshots/6-stay.png" width="220" alt="Before closing when idle: Stay?">
 </p>
 
 Pair the watch once with a code you type in Home Assistant. Press START, say a command, and read
