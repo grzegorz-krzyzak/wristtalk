@@ -30,6 +30,7 @@ WristTalk is made by me, Grzegorz Krzyżak.
 | The recognised command and the reply (text and audio) | to show and play the reply | received from your Home Assistant | on screen until the app closes; not stored |
 | Pairing key | to prove the watch to your Home Assistant | stored on the watch; Home Assistant stores only a hash of it | until you pair again or remove the app |
 | House address and the app's settings | to reach your Home Assistant, your preferences | stored on the watch; edited in the Connect IQ app on your phone, which passes them to the watch | until you change them or remove the app |
+| The timing of each request of a command: the ms since you pressed START, the watch's clock time, how long its previous request took | to measure delays on the way through the phone | your Home Assistant, with the request | not kept by the watch; see "In your Home Assistant" |
 | A watch identifier, the watch model and the app version | to tell your watches apart when pairing; the app version also to check that the watch and the integration fit | the identifier and the model sent to your Home Assistant at pairing; the app version with every request | kept in Home Assistant with the watch |
 
 The watch identifier is the one Connect IQ gives each app on each watch; it is not your Garmin
@@ -53,9 +54,15 @@ Connect IQ app and Garmin passes to the watch.
 The [WristTalk integration](https://github.com/grzegorz-krzyzak/ha-wristtalk#readme) runs in your Home Assistant and passes your command to the Assist pipeline
 you chose for the watch. WristTalk itself keeps no recordings after a command: the audio and the
 reply exist only while the command runs. Your Home Assistant may still keep data according to your
-own settings - for example its logs, the conversation history of your agent, or debug recordings if
-you turned them on - and the speech and AI services in your pipeline process your voice and text
+own settings - for example its logs, the conversation history of your agent, debug recordings if
+you turned them on, or the events WristTalk fires (a command's start and its timing), which its
+recorder keeps like any other - and the speech and AI services in your pipeline process your voice and text
 under their own privacy policies. Those are your choices and are outside this app.
+
+For a bug report, the integration offers each watch's **diagnostics** - a file you download yourself
+from the watch's device page: the watch's model, app version and settings, and how its last 10
+commands ended with their timing, kept only in memory. It holds no command or reply text, no watch
+identifier and no key, and goes nowhere unless you attach it to a report.
 
 ## Your rights
 
