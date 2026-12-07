@@ -60,9 +60,9 @@ recorder keeps like any other - and the speech and AI services in your pipeline 
 under their own privacy policies. Those are your choices and are outside this app.
 
 For a bug report, the integration offers each watch's **diagnostics** - a file you download yourself
-from the watch's device page: the watch's model, app version and settings, and how its last 10
-commands ended with their timing, kept only in memory. It holds no command or reply text, no watch
-identifier and no key, and goes nowhere unless you attach it to a report.
+from the watch's device page, or for every watch from the integration's menu: the watch's model, app
+version and settings, and how its last 10 commands ended with their timing, kept only in memory. It
+holds no command or reply text, no watch identifier and no key, and goes nowhere unless you attach it to a report.
 
 ## Your rights
 
