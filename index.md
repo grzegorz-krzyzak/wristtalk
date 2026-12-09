@@ -28,8 +28,8 @@ the reply in a chat view - long conversations scroll with a finger or the button
 ## What you need
 
 - Home Assistant with Assist, reachable over HTTPS (for example with Home Assistant Cloud).
-- A Garmin watch with a microphone and a speaker - the first version supports the fēnix 8 Solar
-  51 mm.
+- A Garmin watch with a microphone and a speaker - the store page lists the ones it installs on. Tested
+  on a fēnix 8 Solar 51 mm with an iPhone; the other watches in the list have the same hardware and screen.
 - Your phone with Garmin Connect nearby: the watch talks to Home Assistant through it.
 
 ## Get it

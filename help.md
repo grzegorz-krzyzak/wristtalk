@@ -103,7 +103,7 @@ It never runs by itself. BACK while you speak cancels it, and the watch says whe
 <details markdown="1">
 <summary><b>Which watches does WristTalk work on?</b></summary>
 
-The store page lists the watches it installs on. It is tested on a fēnix 8 Solar 51 mm. Would you like it on another watch? Ask through the store page.
+The store page lists the watches it installs on. It is tested on a fēnix 8 Solar 51 mm with an iPhone; the other watches in the list have the same hardware and screen. Would you like it on another watch? Ask through the store page.
 
 </details>
 
