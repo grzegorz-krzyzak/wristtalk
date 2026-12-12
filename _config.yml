@@ -1,6 +1,19 @@
 title: WristTalk
-description: Voice assistant for Home Assistant on a Garmin watch
+# The second half of the browser tab's title on the home page, and the description search engines show
+tagline: Voice assistant for Home Assistant on your Garmin watch
+description: "Voice assistant for Home Assistant on your Garmin watch: press START, speak, and Assist replies on the screen and out loud. Free and open source."
+lang: en
+url: https://grzegorz-krzyzak.github.io
+baseurl: /wristtalk
+# The link preview (forums, chats): the store's header image
+image: /assets/wristtalk-preview.png
 theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+exclude:
+  - README.md
 # The header links to the help and the policy; the title links home
 header_pages:
   - help.md

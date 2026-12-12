@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{%- comment -%} The theme's page layout with its own heading: the tab's title stays short, the heading is the whole sentence {%- endcomment -%}
+<article class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">{{ page.heading | escape }}</h1>
+  </header>
+
+  <div class="post-content">
+    {{ content }}
+  </div>
+
+</article>

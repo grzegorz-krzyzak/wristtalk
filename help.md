@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Help
+description: How to set up and use WristTalk, the voice assistant for Home Assistant on your Garmin watch - pairing, buttons, settings, questions.
 permalink: /help/
 ---
 
@@ -16,7 +17,7 @@ permalink: /help/
 
 You need Home Assistant reachable over **HTTPS** (for example Home Assistant Cloud) and your phone with **Garmin Connect** near the watch - the watch talks to your house through it.
 
-1. **Install the integration.** In Home Assistant, add [WristTalk](https://github.com/grzegorz-krzyzak/ha-wristtalk#readme) from the Marketplace (Home Assistant 2026.11 or newer: Settings → Marketplace → **Add from link**) or through HACS.
+1. **Install the integration.** In Home Assistant, add [WristTalk](https://github.com/grzegorz-krzyzak/ha-wristtalk#readme) from the Marketplace (Home Assistant 2026.12 or newer: Settings → Marketplace → **Add from link**) or through HACS.
 2. **Copy the address.** The integration's options show the address for the watches as a link - copy it.
 3. **Paste it in the Connect IQ app.** WristTalk → Settings → **House address** → Save.
 4. **Pair.** In Home Assistant: WristTalk → **+ Add watch**. Open WristTalk on the watch and type the code it shows in Home Assistant. Pairing stays open for 3 minutes.

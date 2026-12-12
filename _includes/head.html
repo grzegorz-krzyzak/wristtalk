@@ -1,0 +1,31 @@
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- seo -%}
+  <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
+  {%- feed_meta -%}
+  {%- if page.url == "/" %}
+  {%- comment -%} The theme's head plus what the app is, for search engines - no ratings: there are none to give {%- endcomment %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "WristTalk",
+    "description": {{ site.description | jsonify }},
+    "operatingSystem": "Garmin Connect IQ",
+    "applicationCategory": "UtilitiesApplication",
+    "url": {{ "/" | absolute_url | jsonify }},
+    "image": {{ site.image | absolute_url | jsonify }},
+    "downloadUrl": "https://apps.garmin.com/apps/515ad521-de52-4de0-b7f5-00ec036d4914",
+    "license": "https://www.apache.org/licenses/LICENSE-2.0",
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+    "sameAs": [
+      "https://apps.garmin.com/apps/515ad521-de52-4de0-b7f5-00ec036d4914",
+      "https://github.com/grzegorz-krzyzak/garmin-wristtalk",
+      "https://github.com/grzegorz-krzyzak/ha-wristtalk"
+    ]
+  }
+  </script>
+  {%- endif %}
+</head>

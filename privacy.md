@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Privacy Policy
+description: What WristTalk, the voice assistant for Home Assistant on your Garmin watch, does with your voice and data - it goes only to your own Home Assistant.
 permalink: /privacy/
 ---
 
