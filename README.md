@@ -6,5 +6,5 @@ https://grzegorz-krzyzak.github.io/wristtalk/ (GitHub Pages, Jekyll, theme minim
 - `index.md` - the home page, `help.md` - help, `privacy.md` - the privacy policy.
 - `_includes/head.html` - the theme's head plus the app's structured data (JSON-LD) on the home page.
 - The sitemap (`sitemap.xml`), the link preview and the canonical address are made by the plugins in `_config.yml`.
-- **Google Search Console:** the site is verified with the `google_site_verification` code in `_config.yml`
-  (a meta tag in every page's head). Keep it - removing it ends the verification.
+- **Google Search Console:** the site is verified with the file `google7f892b2847914d1a.html` (from Google, in
+  the root). Keep it - removing it ends the verification.
