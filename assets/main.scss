@@ -2,7 +2,15 @@
 # The theme's styles, plus the expandable items (Questions, Something wrong on the watch?)
 ---
 
+// Links darker than the theme's (#2a7ae2 is under 4.5:1 on white), and underlined in the text - not told
+// apart by colour alone
+$brand-color: #1a5fb4;
+
 @import "minima";
+
+.post-content a {
+  text-decoration: underline;
+}
 
 details {
   border-bottom: 1px solid #e8e8e8;
