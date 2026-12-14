@@ -15,11 +15,11 @@ permalink: /help/
 
 ## Set up
 
-You need Home Assistant reachable over **HTTPS** (for example Home Assistant Cloud) and your phone with **Garmin Connect** near the watch - the watch talks to your house through it.
+You need Home Assistant reachable over **HTTPS** (for example Home Assistant Cloud) and your phone with **Garmin Connect** near the watch - the watch talks to Home Assistant through it.
 
 1. **Install the integration.** In Home Assistant, add [WristTalk](https://github.com/grzegorz-krzyzak/ha-wristtalk#readme) from the Marketplace (Home Assistant 2026.12 or newer: Settings → Marketplace → **Add from link**) or through HACS.
 2. **Copy the address.** The integration's options show the address for the watches as a link - copy it.
-3. **Paste it in the Connect IQ app.** WristTalk → Settings → **House address** → Save.
+3. **Paste it in the Connect IQ app.** WristTalk → Settings → **Home Assistant address** → Save.
 4. **Pair.** In Home Assistant: WristTalk → **+ Add watch**. Open WristTalk on the watch and type the code it shows in Home Assistant. Pairing stays open for 3 minutes.
 
 The watch always talks to Home Assistant through your phone - also at home.
@@ -31,7 +31,7 @@ The watch always talks to Home Assistant through your phone - also at home.
 | **START** | Speak a command. Press again to send it at once. |
 | **BACK** | While you speak or the watch recognises the command: cancel it - the watch says whether Home Assistant stopped it. While the reply's voice plays: stop it. On the idle screen: close the app. |
 | **UP / DOWN** | Scroll the conversation. |
-| **Hold UP** | Menu: *Text only* on / off, *Pair again*, the app's version. |
+| **Hold UP** | Menu: *Text only* on / off, *Reply volume* (Quiet, Medium or Loud - the next reply plays at it), *Pair again*, the app's version. |
 | **Touch** | Drag to scroll. A tap only wakes the screen. |
 
 **From the watch face:** add WristTalk to a Face It face or to a Connect IQ face that takes other apps' complications, then hold it to open WristTalk. Garmin's built-in faces do not take it (checked on the fēnix 8).
@@ -42,11 +42,10 @@ In the Connect IQ app on your phone: WristTalk → Settings.
 
 | Setting | What it does |
 |---|---|
-| **House address** | Where the watch finds your Home Assistant. |
+| **Home Assistant address** | Where the watch finds your Home Assistant. |
 | **Listen as soon as it opens** | Opening the app starts listening at once. |
 | **After a reply** | *Wait for START* or *Keep listening* for a conversation. With *Keep listening*, the watch may take a conversation or a radio nearby for a command. |
 | **Reply** | *Voice and text* or *Text only*. |
-| **Reply volume** | Quiet, Medium or Loud. |
 | **Vibration** | *Off*, *Minimal* (reply and errors) or *Full*. |
 | **Close when idle** | 30 s, 1 min or 2 min. After this time the app asks *Exit?* with the watch's own ✓ / ✕: ✓ closes it at once, ✕ (or BACK) keeps it open; with no answer it closes after 10 s. |
 | **Watch face text** | The text of WristTalk on a watch face, up to 12 characters. Empty: the icon alone. See [Questions](#questions) when the face keeps the old text. |
@@ -120,7 +119,7 @@ Turn on Bluetooth and open Garmin Connect.
 </details>
 
 <details markdown="1">
-<summary><b>The house address must start with <code>https://</code></b></summary>
+<summary><b>The Home Assistant address must start with <code>https://</code></b></summary>
 
 Use an HTTPS address. Plain `http://` does not work, not even at home.
 
@@ -205,6 +204,6 @@ After *Pair again*: in Home Assistant, the ⚙ next to the watch, or Settings �
 
 ## Contact & support
 
-- **Something not working?** [Report it on GitHub](https://github.com/grzegorz-krzyzak/ha-wristtalk/issues) - one place for the watch app and the integration. Do not paste your house address.
+- **Something not working?** [Report it on GitHub](https://github.com/grzegorz-krzyzak/ha-wristtalk/issues) - one place for the watch app and the integration. Do not paste your Home Assistant address.
 - **No GitHub account, a question or an idea?** Write to [wristtalk.app@gmail.com](mailto:wristtalk.app@gmail.com).
 - **WristTalk is free.** If it is useful to you, you can support it on [GitHub Sponsors](https://github.com/sponsors/grzegorz-krzyzak).
