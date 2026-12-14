@@ -7,6 +7,16 @@ permalink: /
 
 **Talk to Home Assistant from your Garmin watch.**
 
+{% comment %} The video as its thumbnail, kept here, linking to YouTube - not an embedded player: the pages load
+nothing from other sites (the privacy policy) {% endcomment %}
+<p class="demo-video">
+<a href="https://www.youtube.com/watch?v=AdsfpHO5YB4"><img src="assets/demo-video.jpg" width="1280" height="720"
+alt="WristTalk - voice assistant for Home Assistant on your Garmin watch (fēnix 8 demo)"></a>
+</p>
+
+[Watch the demo on YouTube](https://www.youtube.com/watch?v=AdsfpHO5YB4) (1:13) - more on the
+[WristTalk channel](https://www.youtube.com/@WristTalk-App).
+
 ## How it works
 
 1. Press START and say a command.

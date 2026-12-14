@@ -12,6 +12,51 @@ $brand-color: #1a5fb4;
   text-decoration: underline;
 }
 
+// The demo video's thumbnail: the column's width, 16:9, with a play sign over it - it is a video, not a picture
+.demo-video {
+  margin-bottom: 0.5em;
+}
+
+.demo-video a {
+  position: relative;
+  display: block;
+}
+
+.demo-video img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.demo-video a::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 72px;
+  height: 72px;
+  margin: -36px 0 0 -36px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.demo-video a::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -16px 0 0 -9px;
+  border-style: solid;
+  border-width: 16px 0 16px 28px;
+  border-color: transparent transparent transparent #fff;
+}
+
+.demo-video a:hover::before,
+.demo-video a:focus::before {
+  background: rgba(204, 0, 0, 0.9);
+}
+
 details {
   border-bottom: 1px solid #e8e8e8;
   padding: 0.6em 0;
