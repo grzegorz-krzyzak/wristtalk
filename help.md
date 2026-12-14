@@ -31,7 +31,7 @@ The watch always talks to Home Assistant through your phone - also at home.
 | **START** | Speak a command. Press again to send it at once. |
 | **BACK** | While you speak or the watch recognises the command: cancel it - the watch says whether Home Assistant stopped it. While the reply's voice plays: stop it. On the idle screen: close the app. |
 | **UP / DOWN** | Scroll the conversation. |
-| **Hold UP** | Menu: *Text only* on / off, *Reply volume* (Quiet, Medium or Loud - the next reply plays at it), *Pair again*, the app's version. |
+| **Hold UP** | Menu:<br>• *Text only* - on / off<br>• *Reply volume* - Quiet, Medium or Loud<br>• *Pair again*<br>• the app's version |
 | **Touch** | Drag to scroll. A tap only wakes the screen. |
 
 **From the watch face:** add WristTalk to a Face It face or to a Connect IQ face that takes other apps' complications, then hold it to open WristTalk. Garmin's built-in faces do not take it (checked on the fēnix 8).
