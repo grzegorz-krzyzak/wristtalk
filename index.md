@@ -14,7 +14,7 @@ nothing from other sites (the privacy policy) {% endcomment %}
 alt="WristTalk - voice assistant for Home Assistant on your Garmin watch (fēnix 8 demo)"></a>
 </p>
 
-[Watch the demo on YouTube](https://www.youtube.com/watch?v=AdsfpHO5YB4) (1:13) - more on the
+[Watch the demo on YouTube](https://www.youtube.com/watch?v=AdsfpHO5YB4) (1:13), on the
 [WristTalk channel](https://www.youtube.com/@WristTalk-App).
 
 ## How it works
