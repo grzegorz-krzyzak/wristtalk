@@ -30,7 +30,7 @@ WristTalk is made by me, Grzegorz Krzyżak.
 | Your voice while you give a command (Ogg/Opus audio) | your command | your Home Assistant | the watch keeps it only for the command in progress |
 | The recognised command and the reply (text and audio) | to show and play the reply | received from your Home Assistant | on screen until the app closes; not stored |
 | Pairing key | to prove the watch to your Home Assistant | stored on the watch; Home Assistant stores only a hash of it | until you pair again or remove the app |
-| House address and the app's settings | to reach your Home Assistant, your preferences | stored on the watch; edited in the Connect IQ app on your phone, which passes them to the watch | until you change them or remove the app |
+| Home Assistant address and the app's settings | to reach your Home Assistant, your preferences | stored on the watch; edited in the Connect IQ app on your phone, which passes them to the watch | until you change them or remove the app |
 | The timing of each request of a command: the ms since you pressed START, the watch's clock time, how long its previous request took | to help with the watch's diagnostics | your Home Assistant, with the request | not kept by the watch; see "In your Home Assistant" |
 | A watch identifier, the watch model and the app version | to tell your watches apart when pairing; the app version also to check that the watch and the integration fit | the identifier and the model sent to your Home Assistant at pairing; the app version with every request | kept in Home Assistant with the watch |
 
@@ -47,7 +47,7 @@ background.
 Connect IQ apps reach the internet through the **[Garmin Connect](https://connect.garmin.com/) app on your phone**, over
 Bluetooth; from the phone the request goes over HTTPS to the address you set (for example your [Home
 Assistant Cloud](https://www.nabucasa.com/) address). [Garmin's privacy policy](https://www.garmin.com/privacy/) covers the Garmin Connect and Connect IQ apps
-and the watch - also the app's settings (among them your house address), which you edit in the
+and the watch - also the app's settings (among them your Home Assistant address), which you edit in the
 Connect IQ app and Garmin passes to the watch.
 
 ## In your Home Assistant
