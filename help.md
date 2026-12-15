@@ -45,7 +45,6 @@ In the Connect IQ app on your phone: WristTalk → Settings.
 | **Home Assistant address** | Where the watch finds your Home Assistant. |
 | **Listen as soon as it opens** | Opening the app starts listening at once. |
 | **After a reply** | *Wait for START* or *Keep listening* for a conversation. With *Keep listening*, the watch may take a conversation or a radio nearby for a command. |
-| **Reply** | *Voice and text* or *Text only*. |
 | **Vibration** | *Off*, *Minimal* (reply and errors) or *Full*. |
 | **Close when idle** | 30 s, 1 min or 2 min. After this time the app asks *Exit?* with the watch's own ✓ / ✕: ✓ closes it at once, ✕ (or BACK) keeps it open; with no answer it closes after 10 s. |
 | **Watch face text** | The text of WristTalk on a watch face, up to 12 characters. Empty: the icon alone. See [Questions](#questions) when the face keeps the old text. |
