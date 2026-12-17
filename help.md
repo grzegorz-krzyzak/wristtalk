@@ -31,7 +31,7 @@ The watch always talks to Home Assistant through your phone - also at home.
 | **START** | Speak a command. Press again to send it at once. |
 | **BACK** | While you speak or the watch recognises the command: cancel it - the watch says whether Home Assistant stopped it. While the reply's voice plays: stop it. On the idle screen: close the app. |
 | **UP / DOWN** | Scroll the conversation. |
-| **Hold UP** | Menu:<br>• *Text only* - on / off<br>• *Reply volume* - Quiet, Medium or Loud<br>• *Pair again*<br>• the app's version |
+| **Hold UP** | Menu:<br>• *Text only* - on / off<br>• *Reply volume* - Quiet, Medium or Loud<br>• *Vibration* - on / off: when the reply is ready, before it closes when idle, on an error<br>• *Pair again*<br>• the app's version |
 | **Touch** | Drag to scroll. A tap only wakes the screen. |
 
 **From the watch face:** add WristTalk to a Face It face or to a Connect IQ face that takes other apps' complications, then hold it to open WristTalk. Garmin's built-in faces do not take it (checked on the fēnix 8).
@@ -45,7 +45,6 @@ In the Connect IQ app on your phone: WristTalk → Settings.
 | **Home Assistant address** | Where the watch finds your Home Assistant. |
 | **Listen as soon as it opens** | Opening the app starts listening at once. |
 | **After a reply** | *Wait for START* or *Keep listening* for a conversation. With *Keep listening*, the watch may take a conversation or a radio nearby for a command. |
-| **Vibration** | *Off*, *Minimal* (reply and errors) or *Full*. |
 | **Close when idle** | 30 s, 1 min or 2 min. Then the app asks *Exit?*:<br>• ✓ - closes it at once<br>• ✕ or BACK - keeps it open<br>• no answer - closes after 10 s |
 | **Watch face text** | The text of WristTalk on a watch face:<br>• up to 12 characters<br>• empty - the icon alone<br>• the face keeps the old text - see [Questions](#questions) |
 
