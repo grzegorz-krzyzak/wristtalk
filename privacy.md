@@ -7,13 +7,7 @@ permalink: /privacy/
 
 *Effective date: 2026-12-19.*
 
-WristTalk is a voice assistant for [Home Assistant](https://www.home-assistant.io/) on a [Garmin](https://www.garmin.com/) watch. It has two parts:
-
-- the **[WristTalk watch app](https://github.com/grzegorz-krzyzak/garmin-wristtalk#readme)** ([Connect IQ](https://developer.garmin.com/connect-iq/)), on your Garmin watch;
-- the **[WristTalk integration](https://github.com/grzegorz-krzyzak/ha-wristtalk#readme)**, which you install in your own Home Assistant.
-
-WristTalk is made by me, Grzegorz Krzyżak.
-
+- [About](#about)
 - [In short](#in-short)
 - [What the watch app handles](#what-the-watch-app-handles)
 - [How the data travels](#how-the-data-travels)
@@ -25,6 +19,15 @@ WristTalk is made by me, Grzegorz Krzyżak.
 - [Support (GitHub Sponsors)](#support-github-sponsors)
 - [Children](#children)
 - [Changes and contact](#changes-and-contact)
+
+## About
+
+WristTalk is a voice assistant for [Home Assistant](https://www.home-assistant.io/) on a [Garmin](https://www.garmin.com/) watch. It has two parts:
+
+- the **[WristTalk watch app](https://github.com/grzegorz-krzyzak/garmin-wristtalk#readme)** ([Connect IQ](https://developer.garmin.com/connect-iq/)), on your Garmin watch;
+- the **[WristTalk integration](https://github.com/grzegorz-krzyzak/ha-wristtalk#readme)**, which you install in your own Home Assistant.
+
+WristTalk is made by me, Grzegorz Krzyżak.
 
 ## In short
 
