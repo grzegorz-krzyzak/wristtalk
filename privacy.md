@@ -5,7 +5,7 @@ description: What WristTalk, the voice assistant for Home Assistant on your Garm
 permalink: /privacy/
 ---
 
-*Effective date: 2026-12-07.*
+*Effective date: 2026-12-19.*
 
 WristTalk is a voice assistant for [Home Assistant](https://www.home-assistant.io/) on a [Garmin](https://www.garmin.com/) watch. It has two parts:
 
@@ -18,7 +18,8 @@ WristTalk is made by me, Grzegorz Krzyżak.
 
 - Your voice, what you say and the replies go **only to your own Home Assistant**, at the address you
   set. I run no server, and **neither I nor any other person or company** receives your data from
-  WristTalk.
+  WristTalk. (The only exception: photos you choose to e-mail from WristTalk Checker - see
+  [WristTalk Checker](#wristtalk-checker).)
 - No analytics, no advertising, no tracking, no accounts.
 - What happens to your voice in Home Assistant depends on the [Assist](https://www.home-assistant.io/voice_control/) pipeline **you** chose (for
   example the speech-to-text, conversation agent and text-to-speech services you set up there).
@@ -72,13 +73,33 @@ correct or delete. Everything is in your own Home Assistant and with the provide
 ask them, or remove it there yourself. If you support WristTalk on GitHub Sponsors, what I see about
 that is described under "Support" below; your rights to it (access, correction, and the rest under the
 GDPR, as far as the tax law that requires keeping it allows) - ask at
-[wristtalk.app@gmail.com](mailto:wristtalk.app@gmail.com).
+[wristtalk.app@gmail.com](mailto:wristtalk.app@gmail.com). Photos you e-mailed from WristTalk Checker are
+the exception: write to [wristtalk.app@gmail.com](mailto:wristtalk.app@gmail.com) and I will delete them.
 
 ## Sharing
 
 Neither I nor any other person or company receives, sells or shares your data through WristTalk.
 Nothing is sent anywhere except to the address you set - through the Garmin Connect app on your
-phone, and from there on to the services you chose in your own Home Assistant.
+phone, and from there on to the services you chose in your own Home Assistant. (The one exception:
+photos you choose to e-mail from WristTalk Checker - see [WristTalk Checker](#wristtalk-checker).)
+
+## WristTalk Checker
+
+WristTalk Checker is a separate watch app that tests whether a watch can run WristTalk.
+
+- **Your voice.** The test records a few words and plays them back. The recording stays in the watch's
+  memory and is deleted right after playback - it is never saved or sent.
+- **One web request.** Only if you run the LTE test in "Help us" (on a watch with LTE), the app downloads
+  this website's robots.txt over the watch's LTE, to see whether LTE works. It is a public one-line file
+  for search engines, at grzegorz-krzyzak.github.io/wristtalk/robots.txt; the request carries nothing about
+  you or your watch. This website is hosted on GitHub Pages (see "This website").
+- **What stays on the watch.** While you go through "Help us", the app keeps the test result - the verdict,
+  the LTE result, your answer about the inReach plan and the date - so you can leave and come back. It is
+  deleted when you finish or leave "Help us", start a new test, or remove the app.
+- **Photos you send.** "Help us" asks you to photograph a few screens and e-mail them to
+  [wristtalk.app@gmail.com](mailto:wristtalk.app@gmail.com). Only if you do, I receive the photos and your
+  e-mail address. I use them only to bring WristTalk to more watches and share them with no one. To have
+  them deleted, write to the same address.
 
 ## This website
 
