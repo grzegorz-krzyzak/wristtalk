@@ -107,7 +107,8 @@ WristTalk Checker is a separate watch app that tests whether a watch can run Wri
   you or your watch. This website is hosted on GitHub Pages (see "This website").
 - **What stays on the watch.** While you go through "Help us", the app keeps the test result - the verdict,
   the LTE result, your answer about the inReach plan and the date - so you can leave and come back. It is
-  deleted when you finish or leave "Help us", start a new test, or remove the app.
+  deleted when you finish "Help us", when you choose not to continue it, when you start a new test, or when
+  you remove the app.
 - **Photos you send.** "Help us" asks you to photograph a few screens and e-mail them to
   [wristtalk.app@gmail.com](mailto:wristtalk.app@gmail.com). Only if you do, I receive the photos and your
   e-mail address. I use them only to bring WristTalk to more watches and share them with no one. To have
