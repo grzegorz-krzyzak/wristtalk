@@ -87,3 +87,21 @@ h2 {
 details + p {
   margin-top: 1.5em;
 }
+
+// A table's row read across: every cell starts at the top (the theme centres them, so each column began at
+// another height)
+.post-content th,
+.post-content td {
+  vertical-align: top;
+}
+
+// The privacy policy's data table: set widths - left to the browser, "How long" got a few words a line
+.data-table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.data-table th:nth-child(1) { width: 28%; }
+.data-table th:nth-child(2) { width: 20%; }
+.data-table th:nth-child(3) { width: 24%; }
+.data-table th:nth-child(4) { width: 28%; }

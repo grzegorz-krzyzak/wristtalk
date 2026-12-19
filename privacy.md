@@ -49,6 +49,7 @@ WristTalk is made by me, Grzegorz Krzyżak.
 | Home Assistant address and the app's settings | to reach your Home Assistant, your preferences | stored on the watch; edited in the Connect IQ app on your phone, which passes them to the watch | until you change them or remove the app |
 | The timing of each request of a command: the ms since you pressed START, the watch's clock time, how long its previous request took | to help with the watch's diagnostics | your Home Assistant, with the request | not kept by the watch; see "In your Home Assistant" |
 | A watch identifier, the watch model and the app version | to tell your watches apart when pairing; the app version also to check that the watch and the integration fit | the identifier and the model sent to your Home Assistant at pairing; the app version with every request | kept in Home Assistant with the watch |
+{: .data-table}
 
 The watch identifier is the one Connect IQ gives each app on each watch; it is not your Garmin
 account and it differs between apps.
