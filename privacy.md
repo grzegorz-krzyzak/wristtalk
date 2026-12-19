@@ -14,6 +14,18 @@ WristTalk is a voice assistant for [Home Assistant](https://www.home-assistant.i
 
 WristTalk is made by me, Grzegorz Krzyżak.
 
+- [In short](#in-short)
+- [What the watch app handles](#what-the-watch-app-handles)
+- [How the data travels](#how-the-data-travels)
+- [In your Home Assistant](#in-your-home-assistant)
+- [Your rights](#your-rights)
+- [Sharing](#sharing)
+- [WristTalk Checker](#wristtalk-checker)
+- [This website](#this-website)
+- [Support (GitHub Sponsors)](#support-github-sponsors)
+- [Children](#children)
+- [Changes and contact](#changes-and-contact)
+
 ## In short
 
 - Your voice, what you say and the replies go **only to your own Home Assistant**, at the address you
