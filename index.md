@@ -39,8 +39,8 @@ the reply in a chat view - long conversations scroll with a finger or the button
 ## What you need
 
 - Home Assistant 2026.12 or newer with Assist, reachable over HTTPS (for example with Home Assistant Cloud).
-- A Garmin watch with a microphone and a speaker - the store page lists the ones it installs on. Tested
-  on a fēnix 8 Solar 51 mm with an iPhone; the other watches in the list have the same hardware and screen.
+- A Garmin watch with a microphone and a speaker - the store page lists the ones it installs on. Every
+  watch in the list was tested on a real one - by me or by a user - or has the same hardware and screen as one that was.
 - Your phone with Garmin Connect nearby: the watch talks to Home Assistant through it.
 
 ## Get it
