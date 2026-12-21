@@ -15,7 +15,7 @@ permalink: /help/
 
 ## Set up
 
-You need Home Assistant reachable over **HTTPS** (for example Home Assistant Cloud) and your phone with **Garmin Connect** near the watch - the watch talks to Home Assistant through it.
+You need Home Assistant reachable over **HTTPS** (for example Home Assistant Link) and your phone with **Garmin Connect** near the watch - the watch talks to Home Assistant through it.
 
 1. **Install the integration.** In Home Assistant: Settings → **Marketplace** (or HACS), search for [WristTalk](https://github.com/grzegorz-krzyzak/ha-wristtalk#readme), install it and restart Home Assistant.
 2. **Copy the address.** The integration's options show the address for the watches as a link - copy it.
