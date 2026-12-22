@@ -101,7 +101,8 @@ photos you choose to e-mail from WristTalk Checker - see [WristTalk Checker](#wr
 
 ## WristTalk Checker
 
-WristTalk Checker is a separate watch app that tests whether a watch can run WristTalk.
+WristTalk Checker is a separate watch app that tests whether a watch can run WristTalk. Its source code:
+[garmin-wristtalk-checker](https://github.com/grzegorz-krzyzak/garmin-wristtalk-checker#readme).
 
 - **Your voice.** The test records a few words and plays them back. The recording stays in the watch's
   memory and is deleted right after playback - it is never saved or sent.
