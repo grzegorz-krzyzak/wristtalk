@@ -101,7 +101,7 @@ It never runs by itself. BACK while you speak cancels it, and the watch says whe
 <details markdown="1">
 <summary><b>Which watches does WristTalk work on?</b></summary>
 
-The store page lists the watches it installs on. Every watch in the list was tested on a real one - by me or by a user - or has the same hardware and screen as one that was. Would you like it on another watch? Ask through the store page.
+The store page lists the watches it installs on. Every watch in the list was tested on a real one - by me or by a user - or has the same hardware and screen as one that was. Not sure about your watch, or it is not on the list? Try [WristTalk Checker](https://apps.garmin.com/apps/6a4e1490-8c7e-463a-93f1-5cbbcb0770bc) - a free one-minute check whether your watch can run WristTalk.
 
 </details>
 

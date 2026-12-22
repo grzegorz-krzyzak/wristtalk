@@ -5,7 +5,7 @@ description: What WristTalk, the voice assistant for Home Assistant on your Garm
 permalink: /privacy/
 ---
 
-*Effective date: 2026-12-19.*
+*Effective date: 2026-12-22.*
 
 - [About](#about)
 - [In short](#in-short)
@@ -63,7 +63,7 @@ background.
 
 Connect IQ apps reach the internet through the **[Garmin Connect](https://connect.garmin.com/) app on your phone**, over
 Bluetooth; from the phone the request goes over HTTPS to the address you set (for example your [Home
-Assistant Cloud](https://www.nabucasa.com/) address). [Garmin's privacy policy](https://www.garmin.com/privacy/) covers the Garmin Connect and Connect IQ apps
+Assistant Link](https://www.nabucasa.com/) address). [Garmin's privacy policy](https://www.garmin.com/privacy/) covers the Garmin Connect and Connect IQ apps
 and the watch - also the app's settings (among them your Home Assistant address), which you edit in the
 Connect IQ app and Garmin passes to the watch.
 

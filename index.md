@@ -41,6 +41,7 @@ the reply in a chat view - long conversations scroll with a finger or the button
 - Home Assistant 2026.12 or newer with Assist, reachable over HTTPS (for example with Home Assistant Link).
 - A Garmin watch with a microphone and a speaker - the store page lists the ones it installs on. Every
   watch in the list was tested on a real one - by me or by a user - or has the same hardware and screen as one that was.
+  Not sure about your watch, or it is not on the list? Try [WristTalk Checker](https://apps.garmin.com/apps/6a4e1490-8c7e-463a-93f1-5cbbcb0770bc) - a free one-minute check whether your watch can run WristTalk.
 - Your phone with Garmin Connect nearby: the watch talks to Home Assistant through it.
 
 ## Get it
