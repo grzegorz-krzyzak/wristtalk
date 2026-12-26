@@ -15,9 +15,17 @@ permalink: /help/
 
 ## Set up
 
+{% comment %} The video as its thumbnail, kept here, linking to YouTube - as on the home page {% endcomment %}
+<p class="demo-video">
+<a href="https://www.youtube.com/watch?v=lbPKpjWgoWs"><img src="{{ '/assets/setup-video.jpg' | relative_url }}" width="1280" height="720"
+alt="WristTalk setup in under a minute"></a>
+</p>
+
+[Watch the setup on YouTube](https://www.youtube.com/watch?v=lbPKpjWgoWs) (0:59).
+
 You need Home Assistant reachable over **HTTPS** (for example Home Assistant Link) and your phone with **Garmin Connect** near the watch - the watch talks to Home Assistant through it.
 
-1. **Install the integration.** In Home Assistant: Settings → **Marketplace** (or HACS), search for [WristTalk](https://github.com/grzegorz-krzyzak/ha-wristtalk#readme), install it and restart Home Assistant.
+1. **Install the integration.** In Home Assistant: Settings → **Marketplace** (or HACS), search for [WristTalk](https://github.com/grzegorz-krzyzak/ha-wristtalk#readme) and install it - restart Home Assistant if it asks.
 2. **Copy the address.** The integration's options show the address for the watches as a link - copy it.
 3. **Paste it in the Connect IQ app.** WristTalk → Settings → **Home Assistant address** → Save.
 4. **Pair.** In Home Assistant: WristTalk → **+ Add watch**. Open WristTalk on the watch and type the code it shows in Home Assistant. Pairing stays open for 3 minutes.
